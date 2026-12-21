@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Maths the Fun Way — interactive Applied Mathematics learning for University of Mumbai engineering students under NEP 2020.">
+  <title>Engineering Maths-The Fun Way!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styling.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<header class="header">
+  <div class="container nav">
+    <a class="brand" href="#home"><span class="logo">∑</span><span>Maths the <b>Fun Way</b><small>ENGINEERING · LEARN · PRACTISE</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav id="navLinks">
+      <a href="#home">Home</a><a href="#subjects">Semesters</a><a href="#modules">Modules</a><a href="#quiz">Quiz</a><a href="#practice">Practice</a><a href="#games">Games</a>
+    </nav>
+    <a class="nav-cta" href="#subjects">Start learning ↗</a>
+  </div>
+</header>
+<main>
+<section class="hero" id="home"><div class="container hero-grid">
+  <div>
+    <p class="eyebrow">✦ MUMBAI UNIVERSITY · NEP 2020</p>
+    <h1>Engineering Maths-<br><span>The Fun Way!</span></h1>
+    <p class="lead">Understand Applied Mathematics step by step with clear explanations, worked examples, quick quizzes and practice challenges made for engineering learners.</p>
+    <div class="actions"><a class="button primary" href="#subjects">Explore subjects →</a><a class="button secondary" href="#quiz">Try a quick quiz ✦</a></div>
+    <p class="support">✨ Learn the concept · Follow the steps · Practise with confidence</p>
+  </div>
+  <div class="hero-art"><div class="shape"></div><div class="math-card"><small>YOUR ENGINEERING MATHS SPACE</small><div class="equation">A<span> x</span> = <b>B</b></div><p>Every difficult problem starts with one clear step.</p><div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><strong>✦ Think. Solve. Understand.</strong></div><span class="float f1">π</span><span class="float f2">√</span><span class="float f3">∫  ∑  λ</span></div>
+</div></section>
+
+<section class="stats"><div class="container stats-grid"><div><b>2</b><span>First-year semesters</span></div><div><b>6</b><span>Maths I modules</span></div><div><b>MCQ</b><span>Quick quizzes</span></div><div><b>∞</b><span>Practice opportunities</span></div></div></section>
+
+<section class="section" id="subjects"><div class="container">
+  <div class="heading center"><p class="eyebrow">YOUR LEARNING PATH</p><h2>Choose your <span>semester</span></h2><p>Start with the First Year Engineering Applied Mathematics courses listed in the Mumbai University NEP 2020 scheme.</p></div>
+  <div class="subject-grid">
+    <button class="subject-card lavender active" data-semester="1"><span class="subject-icon">∑</span><span class="subject-code">BSC101</span><b>Applied Mathematics – I</b><small>Semester I · Six modules</small><em>View modules ↗</em></button>
+    <button class="subject-card mint" data-semester="2"><span class="subject-icon">∫</span><span class="subject-code">BSC201</span><b>Applied Mathematics – II</b><small>Semester II · Six modules</small><em>View modules ↗</em></button>
+  </div>
+  <p class="note">The module lists and learning topics follow the applicable Mumbai University First Year Engineering NEP 2020 syllabus supplied for this project.</p>
+</div></section>
+
+<section class="section tint" id="modules"><div class="container">
+  <div class="heading"><p class="eyebrow">STUDY IN SMALL STEPS</p><h2 id="moduleHeading">Applied Mathematics – I <span>modules</span></h2><p id="moduleIntro">Select a module to see its main topics and learning focus.</p></div>
+  <div class="module-layout">
+    <div class="module-list" id="moduleList" aria-label="Syllabus modules"></div>
+    <article class="module-detail" id="moduleDetail" aria-live="polite">
+      <span class="detail-tag">BSC101 · MODULE 01</span><h3>Complex Numbers</h3>
+      <p>Explore powers and roots of complex numbers and use De Moivre’s theorem to work with trigonometric expansions.</p>
+      <h4>Topics covered</h4><ul><li>Powers and roots of a complex number</li><li>Expansion of sinⁿθ and cosⁿθ</li><li>De Moivre’s theorem (prerequisite)</li></ul>
+      <p class="detail-note">Choose a module on the left to view its details.</p>
+    </article>
+  </div>
+</div></section>
+
+<section class="section" id="quiz"><div class="container"><div class="heading center"><p class="eyebrow">CHECK YOUR UNDERSTANDING</p><h2>Engineering maths <span>quiz</span></h2><p>Choose Semester I or Semester II, then practise one module or a mixed quiz.</p></div>
+  <div class="quiz-box">
+    <div class="quiz-settings">
+      <label for="quizSemester">Semester</label>
+      <select id="quizSemester"><option value="1">Semester I — Applied Mathematics I</option><option value="2">Semester II — Applied Mathematics II</option></select>
+      <label for="quizMode">Quiz type</label>
+      <select id="quizMode"><option value="mixed">Mixed — all modules</option><option value="module">One module</option></select>
+      <label for="quizModule">Module</label>
+      <select id="quizModule" disabled><option value="Complex Numbers">Complex Numbers</option><option value="Hyperbolic Functions">Hyperbolic Functions & Logarithms</option><option value="Partial Differentiation">Partial Differentiation</option><option value="Applications">Applications & Successive Differentiation</option><option value="Matrices">Matrices</option><option value="Numerical Methods">Numerical Methods</option></select>
+      <label for="quizCount">Number of questions</label>
+      <input id="quizCount" type="number" min="1" max="15" value="5">
+      <button class="button primary" id="startQuiz">Start new quiz</button>
+    </div>
+    <div class="quiz-meta"><b>⚡ QUICK QUIZ · BSC101</b><span id="quizCounter">Question 1 of 5</span></div><div class="progress"><i id="quizProgress"></i></div><h3 id="quizQuestion"></h3><div class="answers" id="answerGrid"></div><p id="quizFeedback" aria-live="polite">Choose the correct answer.</p><div class="quiz-bottom"><b id="quizScore">Score: 0</b><button class="button primary" id="nextQuestion" disabled>Next question →</button></div>
+  </div>
+</div></section>
+
+<section class="section tint" id="practice"><div class="container practice-grid"><div><p class="eyebrow">PRACTISE THE METHOD</p><h2>One problem at a <span>time.</span></h2><p class="lead">Try a short engineering mathematics question. Check your answer, review the explanation and generate another problem.</p><ul><li>✓ Topic-based questions</li><li>✓ Instant feedback and explanations</li><li>✓ Repeat as often as you like</li></ul></div>
+  <div class="practice-box"><div class="practice-meta"><b>✏️ PRACTICE CORNER</b><span id="practiceTopic">COMPLEX NUMBERS</span></div><label class="practice-label" for="practiceModule">Choose a module</label><select id="practiceModule" aria-label="Choose a practice module"></select><p id="practicePrompt">Find the modulus:</p><div class="practice-question" id="practiceQuestion">|z| = ?</div><form id="practiceForm"><input type="text" id="practiceAnswer" placeholder="Your answer" required aria-label="Your answer"><button class="button primary">Check</button></form><p id="practiceFeedback" aria-live="polite">Give it a try!</p><button class="new-question" id="newPractice">↻ New question</button></div>
+</div></section>
+
+<section class="section" id="games"><div class="container"><div class="heading"><p class="eyebrow">A LITTLE EXTRA PRACTICE</p><h2>Maths mini <span>challenges</span></h2><p>Quick activities to strengthen calculation and problem-solving skills.</p></div>
+  <div class="game-grid"><article class="game purple"><div>⚡</div><small>MENTAL CALCULATION</small><h3>Number Sprint</h3><p>Solve as many integer and arithmetic questions as you can in 30 seconds.</p><button id="startSprint">Play now →</button></article><article class="game orange"><div>🧠</div><small>CONCEPT CHECK</small><h3>Complex Number Check</h3><p>Practise identifying real and imaginary parts of a complex number.</p><button id="startComplex">Play now →</button></article><article class="game mint"><div>∂</div><small>PARTIAL DIFFERENTIATION</small><h3>Derivative Dash</h3><p>Find the partial derivative of a randomly generated expression.</p><button id="startDerivative">Play now →</button></article><article class="game blue"><div>▦</div><small>MATRICES</small><h3>Determinant Drill</h3><p>Calculate the determinant of a 2 × 2 matrix.</p><button id="startDeterminant">Play now →</button></article></div>
+  <div id="gamePlayArea" class="game-play" hidden aria-live="polite"></div>
+</div></section>
+
+<section class="why"><div class="container why-grid"><div class="why-art">∑<small>Understand the steps, not just the answer.</small></div><div><p class="eyebrow">WHY THIS LEARNING SPACE?</p><h2>Clear concepts.<br><span>Stronger problem-solving.</span></h2><ul><li><b>Simple explanations</b><small>Build understanding before moving to harder questions.</small></li><li><b>Worked examples</b><small>Follow each step of a mathematical solution.</small></li><li><b>Active revision</b><small>Use quizzes and practice to check your progress.</small></li><li><b>Syllabus-aware learning</b><small>Organised around the Mumbai University NEP 2020 First Year course structure.</small></li></ul></div></div></section>
+
+<section class="contact" id="contact"><div class="container contact-inner"><div><p class="eyebrow">KEEP IMPROVING</p><h2>Learn a concept.<br><span>Then solve it yourself.</span></h2><p>More notes, solved examples and topic-wise question sets can be added module by module.</p></div><a class="button white" href="#subjects">Explore semesters ↗</a></div></section>
+</main>
+<footer><div class="container footer"><a class="brand" href="#home"><span class="logo">∑</span><span>Maths the <b>Fun Way</b><small>ENGINEERING · LEARN · PRACTISE</small></span></a><p>Made for curious engineering learners.</p><a href="#home">Back to top ↑</a></div><div class="container copyright">© <span id="year"></span> Maths the Fun Way · Educational project</div></footer>
+</body></html>
